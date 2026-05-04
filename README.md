@@ -49,6 +49,3 @@ deve ser validado na entrada). O algoritmo, sabendo que a última parcela pode s
 inferior às anteriores, deve calcular quantas parcelas serão pagas.
 
 
-UNIDADE = 7
-*Sabe-se que a entrada deve ser um número entre 100 e 999, validar a entrada para que não
-permita números fora deste intervalo
